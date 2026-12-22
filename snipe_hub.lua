@@ -42,7 +42,7 @@ local C = {
 
 local F = {
     regular = Enum.Font.Gotham,
-    medium  = Enum.Font.GothamSemibold,
+    medium  = Enum.Font.GothamMedium,
     bold    = Enum.Font.GothamBold,
     black   = Enum.Font.GothamBlack,
     mono    = Enum.Font.Code,
@@ -1442,7 +1442,7 @@ local function addTab(id, label, order)
     page.ScrollBarThickness = 3
     page.ScrollBarImageColor3 = C.accent
     page.ScrollingDirection = Enum.ScrollingDirection.Y
-    page.ElasticBehavior = Enum.ElasticBehavior.WhenScrolling
+    page.ElasticBehavior = Enum.ElasticBehavior.WhenScrollable
     page.ClipsDescendants = true
     page.Visible = false
     page.Parent = contentHost
